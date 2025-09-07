@@ -1,0 +1,138 @@
+    1  history
+    2  sudo apt install terminator
+    3  history
+    4  hist
+    5  history
+    6  source /opt/ros/rolling/setup.bash
+    7  ros2 run demo_nodes_py listener
+    8  sudo pico ~/.bashrc 
+    9  source /opt/ros/rolling/setup.bash
+   10  mkdir -p ~/ros2_ws/src
+   11  cd ~/ros2_ws/src/
+   12  ls
+   13  ros2 pkg create --build-type ament_cmake --license Apache-2.0 cpp_pubsub
+   14  ls
+   15  cd cpp_pubsub/
+   16  ls
+   17  cd ../
+   18  ls
+   19  rm -r cpp_pubsub/
+   20  ls
+   21  ros2 pkg create --build-type ament_python --license Apache-2.0 py_pubsub
+   22  ls
+   23  cd py_pubsub/
+   24  ls
+   25  cd py_pubsub/
+   26  ls
+   27  cat __init__.py
+   28  pico __init__.py 
+   29  wget https://raw.githubusercontent.com/ros2/examples/rolling/rclpy/topics/minimal_publisher/examples_rclpy_minimal_publisher/publisher_member_function.py
+   30  ls
+   31  pico publisher_member_function.py 
+   32  ls
+   33  cd
+   34  cd ~/Downloads/
+   35  ls
+   36  sudo apt install ./code_1.103.2-1755709794_amd64.deb 
+   37  etconf LONG_BIT
+   38  getconf LONG_BIT
+   39  sudo apt install ./code_1.103.2-1755710123_arm64.deb 
+   40  ls
+   41  ls
+   42  cd py_pubsub/
+   43  ls
+   44  wget https://raw.githubusercontent.com/ros2/examples/rolling/rclpy/topics/minimal_subscriber/examples_rclpy_minimal_subscriber/subscriber_member_function.py
+   45  ls
+   46  cd ~/ros2_ws/
+   47  rosdep install -i --from-path src --rosdistro rolling -y
+   48  sudo rosdep init
+   49  rosdep update
+   50  colcon build --packages-select py_pubsub
+   51  ls
+   52  cd src/
+   53  ls
+   54  cd py_pubsub/
+   55  ls
+   56  touch turtle_pub.py
+   57  ls
+   58  source ~/ros2_ws/install/setup.bash 
+   59  cd ~/ros2_ws/
+   60  ls
+   61  colcon build --packages-select py_pubsub
+   62  ros2 run py_pubsub start 
+   63  ls
+   64  ros2 run py_pubsub start 
+   65  ls
+   66  colcon build --symlink-install --packages-select py_pubsub
+   67  ros2 run py_pubsub start 
+   68  ros2 run py_pubsub ls
+   69  colcon build --packages-select py_pubsub
+   70  ros2 run py_pubsub start 
+   71  colcon build --packages-select py_pubsub
+   72  ros2 run py_pubsub start 
+   73  colcon build --packages-select py_pubsub
+   74  ros2 run py_pubsub start 
+   75  rosdep install -i --from-path src --rosdistro rolling -y
+   76  rosdep update
+   77  colcon build --symlink-install --packages-select py_pubsub
+   78  ros2 run turtlesim turtlesim_node 
+   79  code /home/csc/.bashrc 
+   80  source ~/.bashrc 
+   81  turtlesim 
+   82  ls
+   83  cd ~/ros2_ws/src/
+   84  ls
+   85  cd py_pubsub/
+   86  ls
+   87  cd py_pubsub/
+   88  ls
+   89  code .
+   90  cd ../
+   91  ls
+   92  code .
+   93  cd ../
+   94  source install/setup.bash 
+   95  ros2 run py_pubsub listener 
+   96  cd ~/ros2_ws/
+   97  ls
+   98  source install/setup.bash
+   99  ros2 run py_pubsub talker
+  100  source ~/ros2_ws/install/setup.bash 
+  101  ros2 run py_pubsub start 
+  102  cd ~/ros2_ws/src/
+  103  git clone git@github.com:tuw-robotics/Stage.git
+  104  git
+  105  ls
+  106  git clone git@github.com:tuw-robotics/Stage.git
+  107  git clone https://github.com/tuw-robotics/Stage.git
+  108  git clone https://github.com/tuw-robotics/stage_ros2.git
+  109  ls
+  110  cd ../
+  111  sudo apt-get install git cmake g++ libjpeg8-dev libpng-dev libglu1-mesa-dev libltdl-dev libfltk1.1-dev
+  112  sudo apt-get install git cmake g++ libjpeg8-dev libpng-dev libglu1-mesa-dev libltdl-dev 
+  113  sudo apt-get install git cmake g++ libfltk1.1-dev
+  114  cd src/
+  115  rosdep update
+  116  ls
+  117  rosdep install --from-paths ./Stage --ignore-src -r -y
+  118  rosdep install --from-paths ./stage_ros2 --ignore-src -r -y 
+  119  cd ../
+  120  colcon build --symlink-install
+  121  ls
+  122  cd ../
+  123  ls
+  124  cd ~
+  125  ls
+  126  sudo apt-get remove ros-*~
+  127  sudo apt-get remove ros-*
+  128  ls
+  129  sudo rm -r ros2_ws/
+  130  ls
+  131  code /home/csc/.bashrc 
+  132  ros2
+  133  cd
+  134  ls
+  135  mkdir hist
+  136  cd hist/
+  137  ls
+  138  history > hist_9_5_removing_ros.txt
